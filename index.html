@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#08060d">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Three Months With You | Jázmin ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Animated background -->
+    <canvas id="backgroundCanvas" aria-hidden="true"></canvas>
+
+    <!-- Music control -->
+    <button id="musicToggle" class="music-toggle"
+            aria-label="Toggle music">
+        ♫
+    </button>
+
+    <!-- Scene progress -->
+    <div id="progressBar" class="progress-bar"></div>
+
+    <main id="experience">
+
+
+        <!-- ========================================
+             SCENE 1: INTRODUCTION
+        ========================================= -->
+
+        <section class="scene active" id="scene1">
+
+            <span class="eyebrow">
+                September 5 — December 5, 2026
+            </span>
+
+            <div class="intro-heart">♡</div>
+
+            <h1>For <span class="name">Jázmin</span></h1>
+
+            <p class="subtitle">
+                A little universe created just for you.
+            </p>
+
+            <p class="description">
+                Three months. Countless memories.
+                One beautiful story.
+            </p>
+
+            <img
+                src="assets/images/dudu-bubu-intro.png"
+                alt="Dudu and Bubu"
+                class="intro-bears"
+            >
+            
+            <button class="primary-btn" id="startBtn">
+                Begin our journey ♡
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 2: ASCII HEART
+        ========================================= -->
+
+        <section class="scene" id="scene2">
+
+            <span class="eyebrow">Chapter I</span>
+
+            <h2>My heart found you</h2>
+
+            <canvas id="heartCanvas" aria-label="Animated 3D heart"></canvas>
+
+            <p class="heart-hint">
+                Touch my heart ♡
+            </p>
+
+            <p class="description">
+                In a world full of people,
+                my heart found you, Jázmin.
+            </p>
+
+            <img src="assets/images/goma-heart.png"
+                alt="Goma holding a heart"
+                class="heart-goma"
+                id="heartGoma">
+
+            <button class="primary-btn next-btn">
+                Continue ♡
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 3: OUR LOVE TREE
+        ========================================= -->
+
+        <section class="scene" id="scene3">
+
+            <span class="eyebrow">Chapter II</span>
+
+            <h2>Look how our love has grown</h2>
+
+            <div class="tree-container">
+
+            <canvas id="treeCanvas" aria-label="Animated cherry blossom love tree"></canvas>
+
+            <img
+                src="assets/images/dudu-tree.png"
+                alt="Dudu"
+                class="tree-bear tree-dudu"
+            >
+
+            <img
+            src="assets/images/bubu-tree.png"
+            alt="Bubu"
+            class="tree-bear tree-bubu"
+            >
+
+            </div>
+
+            <p class="heart-hint">
+                Touch the blossoms and the bears ♡
+            </p>
+
+            <p class="description">
+                From a little seed to a thousand blossoms.
+                Every passing day, every shared moment,
+                and every little memory has helped
+                our love grow into something beautiful.
+            </p>
+
+            <button class="primary-btn next-btn">
+                Continue ♡
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 4: OUR CONSTELLATION
+        ========================================= -->
+
+        <section class="scene" id="scene4">
+
+            <span class="eyebrow">Chapter III</span>
+
+            <h2>Different countries, same sky</h2>
+
+            <canvas id="constellationCanvas" aria-label="Two stars connected by a heart constellation"></canvas>
+
+            <p class="constellation-hint">
+                Touch our stars and the bears ♡
+            </p>
+
+            <div class="constellation-bears-container">
+
+                <img
+                    src="assets/images/dudu-bubu-stars.png"
+                    alt="Dudu and Bubu with a glowing star"
+                    class="constellation-bears"
+                >
+
+                <div class="golden-star-glow"></div>
+
+            </div>
+
+            <p class="description">
+                No matter how many kilometers separate us,
+                we still look up at the same sky.
+                Two hearts, two countries, one universe.
+            </p>
+
+            <button class="primary-btn next-btn">
+                Continue ♡
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 5: OUR TIME TOGETHER
+        ========================================= -->
+
+        <section class="scene" id="scene5">
+
+            <span class="eyebrow">Chapter IV</span>
+
+            <h2>Every second with you</h2>
+
+            <p class="relationship-date">
+                Since September 5th, 2026 ♡
+            </p>
+
+            <div class="love-timer">
+
+                <div class="time-card months-card">
+
+                    <span class="time-number" id="months">00</span>
+
+                    <span class="time-label">Months</span>
+
+                </div>
+
+                <div class="time-card">
+
+                    <span class="time-number" id="days">00</span>
+
+                    <span class="time-label">Days</span>
+
+                </div>
+
+                <div class="time-card">
+
+                    <span class="time-number" id="hours">00</span>
+
+                    <span class="time-label">Hours</span>
+
+                </div>
+
+                <div class="time-card">
+
+                    <span class="time-number" id="minutes">00</span>
+
+                    <span class="time-label">Minutes</span>
+
+                </div>
+
+                <div class="time-card">
+
+                    <span class="time-number" id="seconds">00</span>
+
+                    <span class="time-label">Seconds</span>
+
+                </div>
+
+            </div>
+
+            <div class="timer-hearts" aria-hidden="true"></div>
+
+            <div class="timer-couples">
+
+                <div class="timer-couple bears-couple">
+                    <img
+                        src="assets/images/dudu-bubu-hug.png"
+                        alt="Dudu and Bubu hugging"
+                        class="timer-couple-image"
+                    >
+                </div>
+
+                <div class="timer-couple cats-couple">
+                    <img
+                        src="assets/images/goma-peach-hug.png"
+                        alt="Goma and Peach hugging"
+                        class="timer-couple-image"
+                    >
+                    <div class="lavender-hearts" aria-hidden="true">
+                        <span>♡</span>
+                        <span>♥</span>
+                        <span>♡</span>
+                        <span>♥</span>
+                        <span>♡</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="infinity-symbol">∞</div>
+
+            <p class="timer-names">
+                David &amp; Jázmin
+            </p>
+
+            <p class="description">
+                Every second with you is another little piece
+                of my favourite story.
+                And this is only the beginning of ours.
+            </p>
+
+            <button class="primary-btn next-btn">
+                Continue ♡
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 6: A LETTER FROM MY HEART
+        ========================================= -->
+
+        <section class="scene" id="scene6">
+
+            <span class="eyebrow">Chapter V</span>
+
+            <h2>A letter from my heart</h2>
+
+            <div class="envelope-container">
+
+                <button class="envelope"
+                        id="envelope"
+                        aria-label="Open your love letter"
+                        aria-expanded="false">
+
+                    <span class="envelope-back"></span>
+
+                    <span class="envelope-paper">
+
+                        <span>For Jázmin</span>
+
+                        <span>♡</span>
+
+                    </span>
+
+                    <span class="envelope-front"></span>
+
+                    <span class="envelope-flap"></span>
+
+                    <span class="envelope-seal">♥</span>
+
+                </button>
+
+            </div>
+
+            <p class="envelope-hint" id="envelopeHint">
+                A little piece of my heart, sealed for you.
+            </p>
+
+            <img src="assets/images/dudu-love-letter.png"
+                alt="Dudu holding a love letter"
+                class="letter-dudu"
+                id="letterDudu">
+
+            <article class="love-letter hidden" id="letter">
+
+                <img src="assets/images/dudu-bubu-letter.png"
+                    alt="Dudu and Bubu"
+                    class="letter-bears"
+                    id="letterBears">
+
+                <div class="letter-decoration">❦</div>
+
+                <p class="letter-date">
+                    December 5th, 2026
+                </p>
+
+                <h3>My dearest Jázmin,</h3>
+
+                <div class="letter-text" id="letterText"></div>
+
+                <div class="letter-signature">
+
+                    <span>With all my love,</span>
+
+                    <strong>David ♡</strong>
+
+                </div>
+
+                <div class="letter-decoration">❦</div>
+
+            </article>
+
+            <button class="primary-btn next-btn hidden"
+                    id="letterNext">
+
+                I have something for you ♡
+
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             SCENE 7: FLOWERS THAT WILL NEVER FADE
+        ========================================= -->
+
+        <section class="scene" id="scene7">
+
+            <span class="eyebrow">Chapter VI</span>
+
+            <h2>Flowers that will never fade</h2>
+
+            <p class="bouquet-dedication">
+                A bouquet of lilies, just for you.
+            </p>
+
+            <canvas id="bouquetCanvas"
+                    aria-label="Animated 3D bouquet of lilies">
+            </canvas>
+
+            <p class="bouquet-hint">
+                Touch or drag your bouquet ♡
+            </p>
+
+            <p class="description">
+                Until the day I can give you real lilies,
+                here are some that will bloom forever.
+            </p>
+
+            <img src="assets/images/dudu-lilies.png"
+                alt="Dudu holding a bouquet of lilies"
+                class="bouquet-dudu"
+                id="bouquetDudu">
+
+            <p class="bouquet-signature">
+                For my beautiful Jázmin, with love.
+            </p>
+
+            <button class="primary-btn next-btn">
+                One last thing ♡
+            </button>
+
+        </section>
+
+
+        
+        <!-- ========================================
+            SCENE 8: OUR FOREVER
+        ========================================= -->
+
+        <section class="scene" id="scene8">
+
+            <span class="eyebrow">
+                Our story continues
+            </span>
+
+            <h2>Happy 3 months, Jázmin ♡</h2>
+
+            <canvas id="finalCanvas" aria-label="Animated heart made of glowing particles"></canvas>
+
+            <p class="final-hint">
+                Touch our forever ♡
+            </p>
+
+            <div class="final-message" id="finalMessage">
+
+                <p class="final-poem">
+                    Of all the stars in the universe,
+                    finding you will always be
+                    my favourite miracle.
+                </p>
+
+                <p class="final-description">
+                    Three months of us.
+                    So many beautiful chapters yet to come.
+                </p>
+
+                <p class="final-love">
+                    I love you soooo muchhhh babyyyyy ♡
+                </p>
+
+                <img src="assets/images/dudu-bubu-final.png"
+                    alt="Dudu and Bubu sharing a kiss"
+                    class="final-bears"
+                    id="finalBears">
+
+                <p class="final-signature">
+                    Forever yours, David ♡
+                </p>
+
+            </div>
+
+            <button class="primary-btn" id="restartBtn">
+                Relive our journey ♡
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
